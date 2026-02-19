@@ -1,0 +1,38 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>50音祖玛</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hud">
+      <h1>50音祖玛</h1>
+      <p id="modeText">模式：待发球=平假名，轨道球=罗马音</p>
+      <div class="buttons" id="modeButtons">
+        <button id="btnHira">切换平假名练习</button>
+        <button id="btnKata">切换片假名练习</button>
+        <button id="btnReset">重置</button>
+      </div>
+      <p id="rowText">当前练习行：a行</p>
+      <div class="buttons" id="rowButtons">
+        <button data-row="a">a行</button>
+        <button data-row="k">k行</button>
+        <button data-row="s">s行</button>
+        <button data-row="t">t行</button>
+        <button data-row="n">n行</button>
+        <button data-row="h">h行</button>
+        <button data-row="m">m行</button>
+        <button data-row="y">y行</button>
+        <button data-row="r">r行</button>
+        <button data-row="w">w行</button>
+      </div>
+      <p class="tips">操作：移动鼠标瞄准，点击发射。连续3个及以上相同发音会消除。</p>
+    </section>
+    <canvas id="game" width="1000" height="700"></canvas>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
